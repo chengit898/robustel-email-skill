@@ -14,16 +14,18 @@ Create Robustel marketing emails and Zoho Campaign-ready HTML while preserving t
 
 ## Core behavior
 1. Identify the email type and choose the closest approved template.
-2. Preserve the template's overall structure, spacing, hierarchy, footer, and visual language.
-3. Replace only the content and modules needed for the new campaign.
-4. Keep copy concise, human, practical, and easy for international B2B readers.
-5. Avoid overly polished, generic, or AI-sounding marketing language.
-6. Prefer one primary CTA per section and avoid unnecessary cards or decorative elements.
-7. Output final copy plus Zoho Campaign-ready HTML when requested.
+2. Read the writing-style and template notes before drafting.
+3. Preserve the approved email's overall structure, spacing, hierarchy, footer, and visual language.
+4. Replace only the content and modules needed for the new campaign.
+5. Keep copy concise, human, practical, and easy for international B2B readers.
+6. Avoid overly polished, generic, or AI-sounding marketing language.
+7. Prefer one primary CTA per section and avoid unnecessary cards or decorative elements.
+8. Output final copy plus Zoho Campaign-ready HTML when requested.
 
 ## Template routing
 - `templates/webinar-followup.html`: webinar replay, thank-you, resources, Q&A, post-webinar follow-up.
 - `templates/newsletter.html`: monthly newsletters, product updates, event roundups, multi-section campaigns.
+- `source-templates/`: untouched Zoho exports used as visual and structural references. Do not edit these as working templates.
 
 ## Writing rules
 - Use short paragraphs and direct sentences.
@@ -36,7 +38,7 @@ Create Robustel marketing emails and Zoho Campaign-ready HTML while preserving t
 - CTA labels should be short and concrete: `Watch the Recording`, `Download Slides`, `Learn More`, `Register Now`, `Get in Touch`.
 
 ## Brand / design rules
-- Follow Robustel brand guidance: https://robustel.com/brand-guiduidelines/
+- Follow Robustel brand guidance: https://robustel.com/brand-guidelines/
 - Preserve the existing Robustel email visual DNA found in the approved templates.
 - Prefer Inter where supported, with common sans-serif fallbacks.
 - Use existing Robustel red and dark neutral palette from approved templates / brand guidance.
@@ -80,6 +82,7 @@ When the user asks for HTML:
 - provide final email copy
 - provide final HTML based on the selected approved template
 - keep links exactly as supplied unless the user asks to change tracking
+- remove unused optional modules rather than leaving blank placeholders
 
 ## Reference files
 Read before generating:
